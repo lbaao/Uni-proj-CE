@@ -1,0 +1,744 @@
+{
+  "format": "logikit-circuit",
+  "version": 1,
+  "next_id": 43,
+  "gates": [
+    {
+      "id": 1,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "A",
+      "value": false,
+      "x": -1452.367728716115,
+      "y": -252.85141550970957,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 2,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "B",
+      "value": null,
+      "x": -1448.4591205505621,
+      "y": -139.50177870870147,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 5,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "PUMP",
+      "value": false,
+      "x": -1454.0022375853455,
+      "y": -324.05914972576613,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 6,
+      "gate_type": "AND",
+      "num_inputs": 2,
+      "label": "",
+      "value": null,
+      "x": -1065.984045150546,
+      "y": -279.99847585954353,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 9,
+      "gate_type": "NOT",
+      "num_inputs": 1,
+      "label": "",
+      "value": null,
+      "x": -1225.1709958930278,
+      "y": -154.92301456187946,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 10,
+      "gate_type": "AND",
+      "num_inputs": 3,
+      "label": "",
+      "value": null,
+      "x": -973.598761237499,
+      "y": -162.02957486288307,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 12,
+      "gate_type": "OUTPUT",
+      "num_inputs": 1,
+      "label": "Valve-B",
+      "value": null,
+      "x": -821.2341083839809,
+      "y": -155.1362113709095,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [],
+      "params": {}
+    },
+    {
+      "id": 13,
+      "gate_type": "OUTPUT",
+      "num_inputs": 1,
+      "label": "Valve-A",
+      "value": null,
+      "x": -817.5386970274592,
+      "y": -279.99847585954353,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [],
+      "params": {}
+    },
+    {
+      "id": 15,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "S1",
+      "value": null,
+      "x": -1446.5403492692915,
+      "y": 14.710579823077538,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 17,
+      "gate_type": "OUTPUT",
+      "num_inputs": 1,
+      "label": "Drain",
+      "value": null,
+      "x": -820.5234523538805,
+      "y": -13.07607095384671,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [],
+      "params": {}
+    },
+    {
+      "id": 18,
+      "gate_type": "AND",
+      "num_inputs": 2,
+      "label": "",
+      "value": null,
+      "x": -1180.1154035846648,
+      "y": -13.0760709538467,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 20,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "A",
+      "value": null,
+      "x": -1446.5403492692917,
+      "y": 212.48615300000895,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 21,
+      "gate_type": "OR",
+      "num_inputs": 2,
+      "label": "",
+      "value": null,
+      "x": -1279.8204446077461,
+      "y": 169.98892240000714,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 22,
+      "gate_type": "NOT",
+      "num_inputs": 1,
+      "label": "",
+      "value": null,
+      "x": -1122.9075931615857,
+      "y": 169.9889224000071,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 23,
+      "gate_type": "MUX",
+      "num_inputs": 3,
+      "label": "MUX",
+      "value": null,
+      "x": -985.6088481461954,
+      "y": 197.77557317693137,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [
+        "D0",
+        "D1",
+        "S"
+      ],
+      "output_labels": [
+        "Y"
+      ],
+      "params": {
+        "select_bits": 1
+      }
+    },
+    {
+      "id": 24,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "F",
+      "value": null,
+      "x": -1031.375096484659,
+      "y": 75.18740798461855,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 25,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "I1",
+      "value": true,
+      "x": -1127.811119769278,
+      "y": 241.90731264616403,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 26,
+      "gate_type": "OUTPUT",
+      "num_inputs": 1,
+      "label": "Warning",
+      "value": null,
+      "x": -822.1579612231114,
+      "y": 197.77557317693135,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [],
+      "params": {}
+    },
+    {
+      "id": 27,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "B",
+      "value": null,
+      "x": -1443.27133153083,
+      "y": 140.56776275385207,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 28,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "A",
+      "value": null,
+      "x": -2346.7913575364732,
+      "y": -309.15270964302863,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 29,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "B",
+      "value": null,
+      "x": -2345.496612037858,
+      "y": -244.6789821499539,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 30,
+      "gate_type": "OR",
+      "num_inputs": 2,
+      "label": "",
+      "value": null,
+      "x": -2188.7913575364732,
+      "y": -280.15270964302863,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 31,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "F",
+      "value": null,
+      "x": -2344.883462799631,
+      "y": -184.8895517482918,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 32,
+      "gate_type": "NOT",
+      "num_inputs": 1,
+      "label": "",
+      "value": null,
+      "x": -2183.6936463231027,
+      "y": -204.05053314717566,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 33,
+      "gate_type": "AND",
+      "num_inputs": 2,
+      "label": "",
+      "value": null,
+      "x": -2053.6529965807295,
+      "y": -281.43009332445536,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 34,
+      "gate_type": "MUX",
+      "num_inputs": 6,
+      "label": "MUX",
+      "value": null,
+      "x": -1835.8748226721573,
+      "y": -297.21249950451124,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "S0",
+        "S1"
+      ],
+      "output_labels": [
+        "Y"
+      ],
+      "params": {
+        "select_bits": 2
+      }
+    },
+    {
+      "id": 35,
+      "gate_type": "OUTPUT",
+      "num_inputs": 1,
+      "label": "PUMP",
+      "value": null,
+      "x": -1556.3674143504413,
+      "y": -323.861737711998,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [],
+      "params": {}
+    },
+    {
+      "id": 36,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "I2",
+      "value": null,
+      "x": -2000.6642799741462,
+      "y": -145.24689246851344,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 37,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "I3",
+      "value": null,
+      "x": -2107.902983228994,
+      "y": -146.87939766241922,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 38,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "I1",
+      "value": null,
+      "x": -2023.7445258190214,
+      "y": -212.9114180917821,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 39,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "S0",
+      "value": null,
+      "x": -1930.5228499187447,
+      "y": -366.9861324269622,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 40,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "S1",
+      "value": null,
+      "x": -1930.5228499187447,
+      "y": -421.36544336879035,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 41,
+      "gate_type": "NOT",
+      "num_inputs": 1,
+      "label": "",
+      "value": null,
+      "x": -1310.9357382237192,
+      "y": -41.358393270920395,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    },
+    {
+      "id": 42,
+      "gate_type": "INPUT",
+      "num_inputs": 0,
+      "label": "F",
+      "value": null,
+      "x": -1445.0371951930667,
+      "y": -55.14452436122719,
+      "width": 0.0,
+      "height": 0.0,
+      "input_labels": [],
+      "output_labels": [
+        ""
+      ],
+      "params": {}
+    }
+  ],
+  "wires": [
+    {
+      "from_gate": 1,
+      "from_output": 0,
+      "to_gate": 6,
+      "to_input": 1
+    },
+    {
+      "from_gate": 5,
+      "from_output": 0,
+      "to_gate": 6,
+      "to_input": 0
+    },
+    {
+      "from_gate": 1,
+      "from_output": 0,
+      "to_gate": 9,
+      "to_input": 0
+    },
+    {
+      "from_gate": 5,
+      "from_output": 0,
+      "to_gate": 10,
+      "to_input": 0
+    },
+    {
+      "from_gate": 9,
+      "from_output": 0,
+      "to_gate": 10,
+      "to_input": 1
+    },
+    {
+      "from_gate": 2,
+      "from_output": 0,
+      "to_gate": 10,
+      "to_input": 2
+    },
+    {
+      "from_gate": 6,
+      "from_output": 0,
+      "to_gate": 13,
+      "to_input": 0
+    },
+    {
+      "from_gate": 10,
+      "from_output": 0,
+      "to_gate": 12,
+      "to_input": 0
+    },
+    {
+      "from_gate": 15,
+      "from_output": 0,
+      "to_gate": 18,
+      "to_input": 1
+    },
+    {
+      "from_gate": 18,
+      "from_output": 0,
+      "to_gate": 17,
+      "to_input": 0
+    },
+    {
+      "from_gate": 20,
+      "from_output": 0,
+      "to_gate": 21,
+      "to_input": 1
+    },
+    {
+      "from_gate": 21,
+      "from_output": 0,
+      "to_gate": 22,
+      "to_input": 0
+    },
+    {
+      "from_gate": 22,
+      "from_output": 0,
+      "to_gate": 23,
+      "to_input": 0
+    },
+    {
+      "from_gate": 24,
+      "from_output": 0,
+      "to_gate": 23,
+      "to_input": 2
+    },
+    {
+      "from_gate": 25,
+      "from_output": 0,
+      "to_gate": 23,
+      "to_input": 1
+    },
+    {
+      "from_gate": 23,
+      "from_output": 0,
+      "to_gate": 26,
+      "to_input": 0
+    },
+    {
+      "from_gate": 27,
+      "from_output": 0,
+      "to_gate": 21,
+      "to_input": 0
+    },
+    {
+      "from_gate": 28,
+      "from_output": 0,
+      "to_gate": 30,
+      "to_input": 0
+    },
+    {
+      "from_gate": 29,
+      "from_output": 0,
+      "to_gate": 30,
+      "to_input": 1
+    },
+    {
+      "from_gate": 31,
+      "from_output": 0,
+      "to_gate": 32,
+      "to_input": 0
+    },
+    {
+      "from_gate": 30,
+      "from_output": 0,
+      "to_gate": 33,
+      "to_input": 0
+    },
+    {
+      "from_gate": 32,
+      "from_output": 0,
+      "to_gate": 33,
+      "to_input": 1
+    },
+    {
+      "from_gate": 33,
+      "from_output": 0,
+      "to_gate": 34,
+      "to_input": 0
+    },
+    {
+      "from_gate": 34,
+      "from_output": 0,
+      "to_gate": 35,
+      "to_input": 0
+    },
+    {
+      "from_gate": 36,
+      "from_output": 0,
+      "to_gate": 34,
+      "to_input": 2
+    },
+    {
+      "from_gate": 37,
+      "from_output": 0,
+      "to_gate": 34,
+      "to_input": 3
+    },
+    {
+      "from_gate": 38,
+      "from_output": 0,
+      "to_gate": 34,
+      "to_input": 1
+    },
+    {
+      "from_gate": 39,
+      "from_output": 0,
+      "to_gate": 34,
+      "to_input": 4
+    },
+    {
+      "from_gate": 40,
+      "from_output": 0,
+      "to_gate": 34,
+      "to_input": 5
+    },
+    {
+      "from_gate": 42,
+      "from_output": 0,
+      "to_gate": 41,
+      "to_input": 0
+    },
+    {
+      "from_gate": 41,
+      "from_output": 0,
+      "to_gate": 18,
+      "to_input": 0
+    }
+  ]
+}
